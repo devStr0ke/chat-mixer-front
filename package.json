@@ -11,7 +11,7 @@
   "dependencies": {
     "emojibase-data": "^17.0.0",
     "frimousse": "^0.4.0",
-    "next": "16.2.6",
+    "next": "16.5.2",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "zustand": "5.0.11"
@@ -22,7 +22,7 @@
     "@types/react": "19",
     "@types/react-dom": "19",
     "eslint": "9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.5.2",
     "tailwindcss": "4",
     "typescript": "5"
   }
